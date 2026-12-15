@@ -1,5 +1,7 @@
 # Quickstart eval: a cost model you can run
 
+> **Cost MODEL with assumed token counts — not a measurement; it diverges from the measured ledger (cold executor measured ≈2.5x).**
+
 **This is a cost model built from declared assumptions, not a measurement.**
 The 39 original trials cannot be re-run; this eval reproduces the cost model, not the measurement.
 

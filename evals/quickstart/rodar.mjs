@@ -104,7 +104,7 @@ const saida = {
 };
 
 writeFileSync(join(pasta, 'saida.json'), `${JSON.stringify(saida, null, 2)}\n`, 'utf8');
-console.log('cost MODEL from declared assumptions, not a measurement');
+console.log('Cost MODEL with assumed token counts — not a measurement; it diverges from the measured ledger (cold executor measured ≈2.5x).');
 for (const nome of Object.keys(braco)) {
   console.log(`${nome}: US$ ${total[nome].toFixed(4)} (${razao[nome].toFixed(2)}x)`);
 }
