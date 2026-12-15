@@ -14,6 +14,14 @@ Cost was bimodal across 15 trials: about US$0.09 for a shell loop versus US$0.21
 Limits (full list under "Evals: results and limits"): raw runs were deleted in 2026-09, k=3 or fewer per arm,
 one prompt family and one model family, mechanical tasks only. Quality differences are not measured (fidelity was 39/39).
 
+## Quick start (5 minutes)
+
+1. Check `node --version` (v20 or higher) and `python3 --version`.
+2. Copy one skill and one rule into a throwaway folder, `~/.claude-kit-demo/`; your `~/.claude` is untouched.
+3. Run `node evals/quickstart/rodar.mjs`; it prints a cost table and `OK`.
+4. Read `evals/quickstart/saida.json` (a cost model from declared assumptions, not a measurement) and the ledger `evals/FATOS.md`.
+5. Full steps in [docs/quickstart.md](docs/quickstart.md); how the pieces fit in [docs/arquitetura.md](docs/arquitetura.md) (diagram).
+
 ## Contents
 
 | Path | What it is |
@@ -22,10 +30,11 @@ one prompt family and one model family, mechanical tasks only. Quality differenc
 | `settings.json` | Global settings: model, effort, three global hooks, one plugin. |
 | `settings.local.repo-exemplo.json` | Per-repository permissions and hook wiring (copy to `<repo>/.claude/settings.local.json`). |
 | `overlay-pessoal.md` | Notes on choosing between skill, rule and hook, plus skill routing (in Portuguese). |
+| `docs/` | Quick start and architecture diagram. |
 | `skills/` | 8 skills (below). |
 | `hooks/` | 14 files (Python, Bash, Node): guards, nudges and helper libraries called by other hooks. |
 | `rules/` | 5 glob-triggered rules (accessibility, Angular API reference, offline-first, web performance, graphify search). |
-| `evals/` | Charter, ledger of findings, five Node graders, trigger fixtures, backlog. |
+| `evals/` | Charter, ledger of findings, five Node graders, trigger fixtures, backlog, and `evals/quickstart/` (a small runnable cost model). |
 
 ### Skills
 
