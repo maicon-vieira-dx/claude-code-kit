@@ -1,6 +1,18 @@
 # Claude Code kit
 
-A personal set of Claude Code skills, hooks, rules and settings, plus a small framework for measuring the cost and quality of agent setups. It was written for daily work in an Angular/Nx monorepo on Windows, then cleaned of project-specific content. Some files still assume that stack (see "Known limits").
+Skills, hooks and rules for Claude Code, plus a small framework that measures what an agent setup costs and whether it still gets the work right.
+In 39 mechanical-edit trials a single warm agent was 2.5x to 3.3x cheaper than delegating, with every fidelity check passing.
+Written for daily work in an Angular/Nx monorepo on Windows, then cleaned of project content; some files still assume that stack (see "Known limits").
+
+| Arm (mechanical edits across 8 to 12 files) | Relative cost | Fidelity |
+| --- | --- | --- |
+| Single warm agent | 1.0x | 39/39 trials pass (all arms) |
+| Plan handed to a cold executor | 2.5x | idem |
+| Three subagents | 3.3x | idem |
+
+Cost was bimodal across 15 trials: about US$0.09 for a shell loop versus US$0.21 file by file, with no overlap.
+Limits (full list under "Evals: results and limits"): raw runs were deleted in 2026-09, k=3 or fewer per arm,
+one prompt family and one model family, mechanical tasks only. Quality differences are not measured (fidelity was 39/39).
 
 ## Contents
 
