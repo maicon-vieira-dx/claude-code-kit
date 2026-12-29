@@ -27,7 +27,7 @@ one prompt family and one model family, mechanical tasks only. Quality differenc
 | Path | What it is |
 | --- | --- |
 | `CLAUDE.md` | Global instructions (the `/graphify` trigger). |
-| `settings.json` | Global settings: model, effort, three global hooks, one plugin. |
+| `settings.json` | Global settings: model, effort, two global hooks, one plugin. |
 | `settings.local.repo-exemplo.json` | Per-repository permissions and hook wiring (copy to `<repo>/.claude/settings.local.json`). |
 | `overlay-pessoal.md` | Notes on choosing between skill, rule and hook, plus skill routing (in Portuguese). |
 | `docs/` | Quick start and architecture diagram. |
