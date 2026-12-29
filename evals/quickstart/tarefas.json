@@ -1,0 +1,27 @@
+{
+  "aviso": "ASSUMPTIONS, not measurements. Every number below is a declared workload parameter of a synthetic task.",
+  "ancoras_do_ledger": {
+    "chamadas_loop_de_shell": 4,
+    "chamadas_arquivo_a_arquivo": 24,
+    "fonte": "evals/FATOS.md F1"
+  },
+  "parametros": {
+    "modelo": "sonnet",
+    "tokens_prefixo": 30000,
+    "tokens_saida_por_chamada": 400,
+    "tokens_novos_por_chamada": 1500,
+    "tokens_plano": 3000,
+    "chamadas_planejamento": 4,
+    "chamadas_orquestracao": 6,
+    "subagentes": 3
+  },
+  "tarefas": [
+    { "id": "M1", "descricao": "rename one symbol across the files", "arquivos": 8 },
+    { "id": "M2", "descricao": "rename one symbol across the files", "arquivos": 9 },
+    { "id": "M3", "descricao": "rename one symbol across the files", "arquivos": 10 },
+    { "id": "M4", "descricao": "rename one symbol across the files", "arquivos": 10 },
+    { "id": "M5", "descricao": "rename one symbol across the files", "arquivos": 11 },
+    { "id": "M6", "descricao": "rename one symbol across the files", "arquivos": 12 }
+  ],
+  "chamadas_por_arquivo": 2
+}

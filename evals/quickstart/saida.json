@@ -1,0 +1,77 @@
+{
+  "natureza": "cost MODEL from declared assumptions, not a measurement",
+  "prices_version": "2026-08-14-real",
+  "modelo": "sonnet",
+  "tarefas": [
+    {
+      "id": "M1",
+      "arquivos": 8,
+      "chamadas": 16,
+      "custo_usd": {
+        "agente_unico": 0.4785,
+        "plano_para_executor_frio": 0.44085,
+        "tres_subagentes": 0.945
+      }
+    },
+    {
+      "id": "M2",
+      "arquivos": 9,
+      "chamadas": 18,
+      "custo_usd": {
+        "agente_unico": 0.53235,
+        "plano_para_executor_frio": 0.4785,
+        "tres_subagentes": 0.945
+      }
+    },
+    {
+      "id": "M3",
+      "arquivos": 10,
+      "chamadas": 20,
+      "custo_usd": {
+        "agente_unico": 0.588,
+        "plano_para_executor_frio": 0.51795,
+        "tres_subagentes": 1.0116
+      }
+    },
+    {
+      "id": "M4",
+      "arquivos": 10,
+      "chamadas": 20,
+      "custo_usd": {
+        "agente_unico": 0.588,
+        "plano_para_executor_frio": 0.51795,
+        "tres_subagentes": 1.0116
+      }
+    },
+    {
+      "id": "M5",
+      "arquivos": 11,
+      "chamadas": 22,
+      "custo_usd": {
+        "agente_unico": 0.64545,
+        "plano_para_executor_frio": 0.5592,
+        "tres_subagentes": 1.07955
+      }
+    },
+    {
+      "id": "M6",
+      "arquivos": 12,
+      "chamadas": 24,
+      "custo_usd": {
+        "agente_unico": 0.7047,
+        "plano_para_executor_frio": 0.60225,
+        "tres_subagentes": 1.07955
+      }
+    }
+  ],
+  "total_usd": {
+    "agente_unico": 3.537,
+    "plano_para_executor_frio": 3.1167,
+    "tres_subagentes": 6.0723
+  },
+  "razao_ao_agente_unico": {
+    "agente_unico": 1,
+    "plano_para_executor_frio": 0.88117,
+    "tres_subagentes": 1.716794
+  }
+}
